@@ -187,7 +187,8 @@ sequenceDiagram
     Lib->>AS: persiste JSON
     U->>S: toca faixa
     S->>P: playTrack(track, list)
-    P->>P: player.replace(preview); play()
+    P->>P: player.replace(preview)
+    P->>P: play()
 ```
 
 ---
